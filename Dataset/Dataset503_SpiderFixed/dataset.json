@@ -1,0 +1,14 @@
+{
+  "channel_names": {
+    "0": "T2"
+  },
+  "labels": {
+    "background": 0,
+    "vertebra": 1,
+    "disc": 2,
+    "canal": 3
+  },
+  "numTraining": 845,
+  "file_ending": ".png",
+  "overwrite_image_reader_writer": "NaturalImage2DIO"
+}
